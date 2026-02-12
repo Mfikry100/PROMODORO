@@ -1,0 +1,119 @@
+#myVideo {
+    position: relative;
+    width: 1512px;
+    height: 982px;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    z-index: -1;
+    top: -237px;
+    src: url("img/001.mp4");
+}
+source {
+    src: url("img/001.mp4");
+}
+
+
+#container {
+    margin: 10px auto 73px 10%;
+    /* margin: 50%; */
+    position: absolute;
+    top: 0;
+    /* left: 51px; */
+    width: 1512px;
+    height: 850px;
+    background-color: rgb(239, 11, 11); 
+    z-index: 0;
+}
+
+#container h1 {
+    position: relative;
+    top: 10%;
+    left: 87%;
+    transform: translateX(-50%);
+    font-size: 64px;
+    color: white;
+    z-index: 1;
+    text-shadow: 0px 4px 10px aliceblue;
+    font-family: cursive;
+}
+
+#playIcon {
+    position: relative;
+    top: -1099px;
+    left: 368px;
+    z-index: 1;
+}
+
+#musicIcon {
+    position: relative;
+    top: -1019px;
+    left: 974px;
+    z-index: 1;
+}
+
+hr {
+    position: relative;
+    width: 407px;
+    top: 42px;
+    left: 12px;
+    height: 3px;
+    background-color: white;
+}
+
+
+#play {
+    width: 55px;
+    height: 75px;
+    cursor: pointer;
+}
+
+#reset {
+    width: 65px;
+    height: 50px;
+    cursor: pointer;
+}
+
+#timeDisplay {
+    position: relative;
+    top: -1014px;
+    background-color: #ebe8e8a3;
+    width: 28%;
+    height: 18%;
+    margin: auto;
+    border-radius: 7px;
+    backdrop-filter: blur(9px);
+    border: solid;
+    border-color: white;
+    border-width: 2px;
+
+}
+
+#timeButtons {
+    display: flex;
+    position: relative;
+    justify-content: space-around;
+    width: 20%;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+    top: -75%;
+    left: 80%;
+    /* background-color: aqua; */
+}
+
+#time {
+    position: relative;
+    font-size: 100px;
+    top: 16px;
+    left: 60px;
+    color: white;
+}
+
+#toggleIcon {
+    position: relative;
+    top: 20px;
+    right: -1334px;
+    cursor: pointer;
+}
+
